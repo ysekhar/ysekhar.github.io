@@ -1,0 +1,13 @@
+# AI discovery — Yogish Sekhar
+
+Site: https://www.yogish-sekhar.com
+Summary: /llms.txt
+Full corpus: /llms-full.txt
+Sitemap: https://www.yogish-sekhar.com/sitemap.xml
+
+Semiconductor Engineering Executive — open silicon infrastructure, Verilator, and Pavona.
+
+Contact: https://www.linkedin.com/in/ycsekhar
+Schedule: https://calendar.app.google/7JkkxsDXkvRbPCmQ9
+
+Generated: 2026-07-10
