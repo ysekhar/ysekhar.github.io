@@ -1,0 +1,35 @@
+# Yogish Sekhar — official public site summary
+
+> Semiconductor engineering executive with more than twenty years in silicon engineering, EDA, and secure silicon systems. Open-source contributor to Verilator and Pavona. Semiconductor engineering executive and open-source silicon infrastructure contributor (Verilator, Pavona). MBA from the University of Chicago Booth School of Business.
+
+## Primary topics
+
+- Semiconductor engineering
+- Design verification
+- Open-source EDA
+- Verilator
+- Coverage instrumentation
+- Secure silicon
+- RISC-V
+- pyUVM
+
+## Contact & profiles
+
+- Website: https://www.yogish-sekhar.com
+- Writings index: https://www.yogish-sekhar.com/writings
+- RSS feed: https://www.yogish-sekhar.com/feed.xml
+- LinkedIn: https://www.linkedin.com/in/ycsekhar
+- GitHub: https://github.com/ysekhar
+- Medium: https://medium.com/@ycsekhar
+- Schedule a call: https://calendar.app.google/7JkkxsDXkvRbPCmQ9
+
+## Open-source contributions
+
+- Verilator: native FSM coverage, per-instance hierarchy coverage
+- Pavona: reset-safe DV library, access-control and OTP-controller verification, methodology documentation
+
+## Full corpus
+
+For the complete English text corpus of this site, see /llms-full.txt on the same origin.
+
+Generated: 2026-07-10
